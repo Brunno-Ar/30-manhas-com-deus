@@ -106,6 +106,9 @@ src="https://www.facebook.com/tr?id=1189519633601952&ev=PageView&noscript=1"
   .brand{display:flex;align-items:center;gap:10px;font-family:"Newsreader",Georgia,serif;font-size:1.12rem;font-weight:600;color:var(--ink);text-decoration:none;min-height:40px}
   .brand svg{flex:none}
   .topbar .btn{padding:10px 18px;font-size:.95rem}
+  .topbar-cta{display:flex;flex-direction:column;align-items:flex-end;gap:3px}
+  .topbar-note{font-size:.72rem;color:var(--ink-soft);white-space:nowrap}
+  @media (max-width:640px){.topbar-note{display:none}}
   @media (max-width:520px){.brand span{display:none}.topbar .btn{padding:10px 14px}}
 
   /* ---------- buttons ---------- */
@@ -441,7 +444,10 @@ src="https://www.facebook.com/tr?id=1189519633601952&ev=PageView&noscript=1"
       <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#b97e26" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 3v3M5.6 5.6l2.1 2.1M18.4 5.6l-2.1 2.1"/><path d="M6 17a6 6 0 0 1 12 0"/><path d="M3 21h18M6.5 17.5h11"/></svg>
       <span>30 Manhãs com Deus</span>
     </a>
-    <a class="btn" href="https://pay.cakto.com.br/6ifxzis_1499641">Quero começar · R$ 14,90</a>
+    <div class="topbar-cta">
+      <a class="btn" href="https://pay.cakto.com.br/6ifxzis_1499641">Quero começar · R$ 14,90</a>
+      <span class="topbar-note">Pix ou cartão · acesso imediato · garantia de 7 dias</span>
+    </div>
   </div>
 </header>
 
